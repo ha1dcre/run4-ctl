@@ -1,8 +1,22 @@
-# RUN4 CTL
+# RUN4 Control
 
-**Turn an M-VAVE FM-1 into a hands-on controller for RUN4 on iPad and iPhone. Build your own controller with the free, MIT-licensed SDK.**
+Use a hardware controller with RUN4 on iPad and iPhone, or build your own with the MIT-licensed RUN4 Controller SDK.
 
-[Download SDK 0.2.1](https://github.com/ha1dcre/run4-ctl/releases/tag/sdk-v0.2.1) · [Firmware for RUN4 1.9](https://github.com/ha1dcre/run4-ctl/releases/tag/v0.9.4) · [FM-1 manual](docs/MANUAL.md)
+[Controllers](#controllers) · [Download the SDK](https://github.com/ha1dcre/run4-ctl/releases/download/sdk-v0.2.1/run4ctl-sdk-0.2.1.zip) · [Build a controller](#build-a-controller-for-run4)
+
+## Controllers
+
+### M-VAVE FM-1
+
+RUN4 mode gives you the app's parameters, transport, and Tape waveform on the FM-1. The firmware also has standalone **Synth**, **AMB**, and **DUB** modes. Press **SEL + HOME** to cycle through them.
+
+For RUN4 on iPad or iPhone, use the USB firmware package. Back up your FM-1, connect it over USB, and open **Settings → MIDI → FM-1 Firmware** in RUN4. [Download FM-1 firmware](https://github.com/ha1dcre/run4-ctl/releases/tag/v0.9.4) · [FM-1 manual](docs/MANUAL.md)
+
+### Teenage Engineering OP-1 Field
+
+RUN4 FIELD adds a USB-MIDI controller to the OP-1 Field through Open Field. Use its four encoders to adjust RUN4 parameters, and see the Tape waveform or piano roll on the device. It requires OP-1 Field OS **1.7.3** and Open Field.
+
+[Download RUN4 FIELD](https://github.com/ha1dcre/run4-ctl/releases/download/op1-field/RUN4-FIELD.zip) · [Installation and manual](docs/op1-field/README.md)
 
 ## Build a controller for RUN4
 
@@ -27,16 +41,10 @@ The example runs a controller and a small host in the same process. Watch them e
 
 The session helper defaults to **controller profile 1.2**. Opt in to Tape waveform, meter and piano-roll feedback as supported by your layout. The bundled codec and reference cover protocol **1.8**. [Protocol reference](https://github.com/ha1dcre/run4-ctl/blob/sdk-v0.2.1/docs/PROTOCOL.md)
 
-## Use the FM-1 with RUN4
-
-**RUN4 1.9 uses the USB firmware package from [RUN4 CTL 0.9.4](https://github.com/ha1dcre/run4-ctl/releases/tag/v0.9.4).** Connect an M-VAVE FM-1 over USB and open **Settings → MIDI → FM-1 Firmware** in RUN4. Back up your device before changing its firmware. [FM-1 manual](docs/MANUAL.md)
-
-RUN4 mode gives you the app's parameters, transport and Tape waveform on the hardware. The firmware also has standalone **Synth**, **AMB** and **DUB** modes. On the FM-1, **SEL + HOME** cycles through them.
-
-## Firmware development and licences
+## FM-1 firmware development and licences
 
 [Build and test instructions for 0.9.4](https://github.com/ha1dcre/run4-ctl/blob/v0.9.4/README.md) · [iOS installer source](https://github.com/ha1dcre/run4-ctl/tree/v0.9.4/tools/ios) · [Credits and third-party notices](NOTICE)
 
-The firmware is GPL-3.0. The standalone SDK, wire protocol and its codec are [MIT-licensed](https://github.com/ha1dcre/run4-ctl/blob/sdk-v0.2.1/LICENSE-MIT). The iOS installer source is MPL-2.0. See [NOTICE](NOTICE) for project credits and component licences.
+The FM-1 firmware is GPL-3.0. The standalone SDK, wire protocol, and codec are [MIT-licensed](https://github.com/ha1dcre/run4-ctl/blob/sdk-v0.2.1/LICENSE-MIT). The iOS installer source is MPL-2.0. See [NOTICE](NOTICE) for project credits and component licences. The [RUN4 FIELD adapter](https://github.com/ha1dcre/run4-field) has its own MIT licence.
 
 RUN4 CTL is an independent project built on [fm1-base](https://github.com/charlesvestal/fm1-base). M-VAVE is the maker of the FM-1. For your own device or firmware, use your own name and describe its compatibility as **RUN4 CTL protocol support**.
