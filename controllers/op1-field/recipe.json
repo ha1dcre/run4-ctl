@@ -1,0 +1,27 @@
+{
+  "name": "RUN4 FIELD",
+  "version": 4,
+  "interface": 1,
+  "build": "run4_field",
+  "sources": [
+    "src/controller.cpp",
+    "src/display.cpp",
+    "src/platform.cpp",
+    "src/runtime.cpp",
+    "src/rx_hook.s",
+    "src/usb_input.cpp",
+    "generated/codec.cpp",
+    "generated/session.cpp",
+    "generated/transport.cpp",
+    "generated/card.s",
+    "generated/usb_table.s"
+  ],
+  "card": {
+    "level": 4,
+    "frame": "run4_field_frame",
+    "input": "run4_field_input",
+    "pick": null,
+    "pictures": false
+  },
+  "sum": true
+}

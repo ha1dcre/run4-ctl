@@ -20,7 +20,7 @@ For RUN4 on iPad or iPhone, use the USB firmware package. Back up your FM-1, con
 
 RUN4 FIELD adds a USB-MIDI controller to the OP-1 Field through Open Field. Use its four encoders to adjust RUN4 parameters, and see the Tape waveform or piano roll on the device. It requires OP-1 Field OS **1.7.3** and Open Field.
 
-[Download RUN4 FIELD](https://github.com/ha1dcre/run4-ctl/releases/download/op1-field/RUN4-FIELD.zip) · [Installation and manual](docs/op1-field/README.md)
+[Download RUN4 FIELD](https://github.com/ha1dcre/run4-ctl/releases/download/op1-field/RUN4-FIELD.zip) · [Installation and manual](docs/op1-field/README.md) · [Adapter source](controllers/op1-field/)
 
 ## Build a controller for RUN4
 
@@ -45,10 +45,10 @@ The example runs a controller and a small host in the same process. Watch them e
 
 The session helper defaults to **controller profile 1.2**. Opt in to Tape waveform, meter and piano-roll feedback as supported by your layout. The bundled codec and reference cover protocol **1.8**. [Protocol reference](https://github.com/ha1dcre/run4-ctl/blob/sdk-v0.2.1/docs/PROTOCOL.md)
 
-## FM-1 firmware development and licences
+## Development and licences
 
 [Build and test instructions for 0.9.4](https://github.com/ha1dcre/run4-ctl/blob/v0.9.4/README.md) · [iOS installer source](https://github.com/ha1dcre/run4-ctl/tree/v0.9.4/tools/ios) · [Credits and third-party notices](NOTICE)
 
-The FM-1 firmware is GPL-3.0. The standalone SDK, wire protocol, and codec are [MIT-licensed](https://github.com/ha1dcre/run4-ctl/blob/sdk-v0.2.1/LICENSE-MIT). The iOS installer source is MPL-2.0. See [NOTICE](NOTICE) for project credits and component licences. The [RUN4 FIELD adapter](https://github.com/ha1dcre/run4-field) has its own MIT licence.
+The FM-1 firmware is GPL-3.0. The standalone SDK, wire protocol, and codec are [MIT-licensed](https://github.com/ha1dcre/run4-ctl/blob/sdk-v0.2.1/LICENSE-MIT). The iOS installer source is MPL-2.0. The [RUN4 FIELD adapter](controllers/op1-field/) has its own [MIT licence](controllers/op1-field/LICENSE) and [build instructions](controllers/op1-field/BUILD.md). See [NOTICE](NOTICE) for project credits and component licences.
 
 RUN4 CTL is an independent project built on [fm1-base](https://github.com/charlesvestal/fm1-base). M-VAVE is the maker of the FM-1. For your own device or firmware, use your own name and describe its compatibility as **RUN4 CTL protocol support**.

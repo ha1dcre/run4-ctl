@@ -1,0 +1,39 @@
+{
+  "schema": 2,
+  "id": "op1f-1.7.3-run4-field",
+  "device": "OP-1 Field",
+  "firmware_version": "1.7.3+0",
+  "cpu": "bf703",
+  "stock_sha256": "d134eb1ac7ad88e8370d988329cd5d7419f016005b1d269034f9cf7166fad0ec",
+  "stock_bytes": 2079016,
+  "module_base": "0x8d2e4234",
+  "reserved_bytes": 2097152,
+  "patches": [
+    {
+      "address": "0x8fc8e0a8",
+      "length": 8,
+      "sum": "0xe9258e01",
+      "group": "run4 field",
+      "name": "The entry of the device-side USB MIDI 1.0 event-packet parser."
+    }
+  ],
+  "image": [],
+  "tables": [
+    {
+      "file": "generated/usb_table.s",
+      "part": "run4 field",
+      "symbol": "op1f_boot_table",
+      "entries": [
+        {
+          "address": "0x8fc8e0a8",
+          "form": "jump",
+          "target": "run4_usb_filter",
+          "room": "run4_usb_stock",
+          "copies": 10,
+          "sum": "0x878691fb",
+          "does": "Filters RUN4 SysEx before the stock parser and passes through other event packets."
+        }
+      ]
+    }
+  ]
+}

@@ -68,4 +68,4 @@ Emulator tests cover USB-MIDI input, transport, the Tape and piano roll views, a
 
 ## Source and licences
 
-RUN4 FIELD is an independent Open Field pack. The Field adapter is MIT-licensed. Its download includes the compiled MIT-licensed RUN4 Controller SDK component and the original licence notices. The SDK source is available separately. [Field adapter source](https://github.com/ha1dcre/run4-field) · [Third-party notices](https://github.com/ha1dcre/run4-field/blob/main/THIRD_PARTY.md) · [SDK release](https://github.com/ha1dcre/run4-ctl/releases/tag/sdk-v0.2.1)
+RUN4 FIELD is an independent Open Field pack. The Field adapter is MIT-licensed. Its download includes the compiled MIT-licensed RUN4 Controller SDK component and the original licence notices. The SDK source is available separately. [Field adapter source](../../controllers/op1-field/) · [Build instructions](../../controllers/op1-field/BUILD.md) · [Third-party notices](../../controllers/op1-field/THIRD_PARTY.md) · [SDK release](https://github.com/ha1dcre/run4-ctl/releases/tag/sdk-v0.2.1)
