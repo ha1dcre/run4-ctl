@@ -8,11 +8,15 @@ Use a hardware controller with RUN4 on iPad and iPhone, or build your own with t
 
 ### M-VAVE FM-1
 
+![RUN4 Tape waveform and parameter controls in the FM-1 simulator](tests/screens/tape_view.png)
+
 RUN4 mode gives you the app's parameters, transport, and Tape waveform on the FM-1. The firmware also has standalone **Synth**, **AMB**, and **DUB** modes. Press **SEL + HOME** to cycle through them.
 
 For RUN4 on iPad or iPhone, use the USB firmware package. Back up your FM-1, connect it over USB, and open **Settings → MIDI → FM-1 Firmware** in RUN4. [Download FM-1 firmware](https://github.com/ha1dcre/run4-ctl/releases/tag/v0.9.4) · [FM-1 manual](docs/MANUAL.md)
 
 ### Teenage Engineering OP-1 Field
+
+![RUN4 Tape waveform and parameter controls in the OP-1 Field simulator](docs/op1-field/images/tape.png)
 
 RUN4 FIELD adds a USB-MIDI controller to the OP-1 Field through Open Field. Use its four encoders to adjust RUN4 parameters, and see the Tape waveform or piano roll on the device. It requires OP-1 Field OS **1.7.3** and Open Field.
 
